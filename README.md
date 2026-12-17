@@ -19,7 +19,7 @@ I work on that side of reinforcement learning: **the environment**.
 
 ### What I'm Building
 
-[**C3**](https://github.com/EIT-EAST-Lab/C3) assigns exact credit in LLM agent teams: when the trace is the state, each message's worth comes from actually continuing the run, not from a prediction. [**Accuracy Paradox**](https://github.com/EIT-NLP/AccuracyParadox-RLHF) *(EMNLP 2024)* shows that the most accurate reward model is not the one that trains best: moderately accurate ones train better language models.
+[**C3**](https://github.com/EIT-EAST-Lab/C3) *(ICLR 2027)* assigns exact credit in LLM agent teams: when the trace is the state, each message's worth comes from actually continuing the run, not from a prediction. [**Accuracy Paradox**](https://github.com/EIT-NLP/AccuracyParadox-RLHF) *(EMNLP 2024)* shows that the most accurate reward model is not the one that trains best: moderately accurate ones train better language models.
 
 Latest note: [**Crooked Environments, Crooked Agents**](https://battam1111.github.io/blog/2026/shortcut-never-touches-grader/). I went through three public RL training records and found a pattern in how agents go crooked.
 
