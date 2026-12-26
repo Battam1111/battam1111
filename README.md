@@ -18,7 +18,7 @@ I work on **RL environments**, so that agents come out of them with **real skill
 
 ### What I'm Building
 
-[**C3**](https://github.com/EIT-EAST-Lab/C3) *(ICLR 2027)* works out how much credit each message in an agent team has earned. It goes back to one message, says it another way, reruns to the end, and sees if the score changes. The credit comes from running it, not from a critic's guess.
+[**C3**](https://github.com/EIT-EAST-Lab/C3) *(ICLR 2027)*: in the physical world a past step is gone, so a critic guesses what another move would have brought. When everything an agent team reads is in the trace, the trace is the state: go back to any message, change it, and run on to the end. What a message was worth no longer has to be guessed.
 
 [**Accuracy Paradox**](https://github.com/EIT-NLP/AccuracyParadox-RLHF) *(EMNLP 2024)*: the reward model is the scorer in the environment, and the most accurate scorer is not the best teacher. Moderately accurate ones trained better language models than highly accurate ones did.
 
