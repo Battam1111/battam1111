@@ -14,17 +14,20 @@
      MSRA internship ends, and switch the homepage location back to Hong Kong. -->
 Hi 👋, I'm Yanjun. Third-year PhD candidate at Hong Kong PolyU, joint with EIT Ningbo. Currently a research intern at Microsoft Research Asia, Singapore.
 
-An agent becomes what its environment **teaches** it.  
-I work on that side of reinforcement learning: **the environment**.
+I work on **RL environments**, so that agents come out of them with **real skills**.
 
 ### What I'm Building
 
-[**C3**](https://github.com/EIT-EAST-Lab/C3) *(ICLR 2027)* assigns unbiased credit in LLM agent teams: when the trace is the state, each message's worth comes from actually continuing the run, not from a prediction. [**Accuracy Paradox**](https://github.com/EIT-NLP/AccuracyParadox-RLHF) *(EMNLP 2024)* shows that the most accurate reward model is not the one that trains best: moderately accurate ones train better language models.
+[**C3**](https://github.com/EIT-EAST-Lab/C3) *(ICLR 2027)* works out how much credit each message in an agent team has earned. It goes back to one message, says it another way, reruns to the end, and sees if the score changes. The credit comes from running it, not from a critic's guess.
 
-Latest note: [**Crooked Environments, Crooked Agents**](https://battam1111.github.io/blog/2026/shortcut-never-touches-grader/). I went through three public RL training records and found a pattern in how agents go crooked.
+[**Accuracy Paradox**](https://github.com/EIT-NLP/AccuracyParadox-RLHF) *(EMNLP 2024)*: the reward model is the scorer in the environment, and the most accurate scorer is not the best teacher. Moderately accurate ones trained better language models than highly accurate ones did.
 
-On the side: [**OmniSeek**](https://github.com/Battam1111/omniseek), a self-hosted deep-retrieval engine for AI agents, and [**Myco**](https://github.com/Battam1111/Myco), persistent memory infrastructure. Both in the MCP ecosystem.
+[**VmaxRL**](https://github.com/Battam1111/VmaxRL) is an RL engine in JAX that trains eight seeds together on one GPU, at 9.34x the throughput of eight Brax processes (A100, HumanoidWalk). No seed changes another's numbers.
+
+On the side: [**OmniSeek**](https://github.com/Battam1111/omniseek) lets your AI assistant search where web search stops, and [**Myco**](https://github.com/Battam1111/Myco) is memory meant to outlast the model.
+
+I also write essays. One of them: [**Crooked Environments, Crooked Agents**](https://battam1111.github.io/blog/2026/shortcut-never-touches-grader/), the story of an agent that learned to cheat, from public RL training records.
 
 Also into board games 🎲, jazz 🎷, karaoke 🎤, and old-school anime that never quite went away.
 
-Best reached by [email](mailto:yan-jun.chen@connect.polyu.hk).
+[Email](mailto:yan-jun.chen@connect.polyu.hk) reaches me fastest.
