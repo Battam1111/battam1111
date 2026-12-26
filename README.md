@@ -14,7 +14,7 @@
      MSRA internship ends, and switch the homepage location back to Hong Kong. -->
 Hi 👋, I'm Yanjun. Third-year PhD candidate at Hong Kong PolyU, joint with EIT Ningbo. Currently a research intern at Microsoft Research Asia, Singapore.
 
-I work on **RL environments**, so that agents come out of them with **real skills**.
+I work on **RL environments** for long-horizon agents.
 
 ### What I'm Building
 
