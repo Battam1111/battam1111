@@ -1,4 +1,4 @@
-<h1 align="center">Yanjun Chen</h1>
+<h1 align="center">Yanjun Chen 陈彦筠</h1>
 
 <p align="center">
 <a href="https://battam1111.github.io">Homepage</a>
