@@ -26,7 +26,7 @@ I work on **RL environments** for long-horizon agents.
 
 On the side: [**OmniSeek**](https://github.com/Battam1111/omniseek) lets your AI assistant search where web search stops, and [**Myco**](https://github.com/Battam1111/Myco) is memory meant to outlast the model.
 
-I also write essays. One of them: [**Crooked Environments, Crooked Agents**](https://battam1111.github.io/blog/2026/shortcut-never-touches-grader/), the story of an agent that learned to cheat, from public RL training records.
+I also write essays. One of them: [**Crooked Environments, Crooked Agents**](https://battam1111.github.io/blog/2026/shortcut-never-touches-grader/), the story of an agent that learned to cheat, from public RL training records. I illustrate them in [**Wonky Crayon**](https://github.com/Battam1111/WonkyCrayon): by code, crooked on purpose.
 
 Also into board games 🎲, jazz 🎷, karaoke 🎤, and old-school anime that never quite went away.
 
