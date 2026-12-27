@@ -8,11 +8,10 @@
 <a href="https://orcid.org/0009-0001-9065-9137">ORCID</a>
 </p>
 
-<!-- Year marker: PhD started Sept 2024, so bump the ordinal every September.
-     This is the only surface that carries a year count.
+<!-- The year he expects to graduate is also on the homepage and in both CVs: change them together.
      Internship marker: drop the "Currently a research intern" sentence when the
      MSRA internship ends, and switch the homepage location back to Hong Kong. -->
-Hi 👋, I'm Yanjun. Third-year PhD candidate at Hong Kong PolyU, joint with EIT Ningbo. Currently a research intern at Microsoft Research Asia, Singapore.
+Hi 👋, I'm Yanjun. PhD candidate at Hong Kong PolyU (expected 2028), joint with EIT Ningbo. Currently a research intern at Microsoft Research Asia, Singapore.
 
 I work on **RL environments** for long-horizon agents.
 
