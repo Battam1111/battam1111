@@ -1,7 +1,7 @@
 <h1 align="center">Yanjun Chen 陈彦筠</h1>
 
 <p align="center">
-<a href="https://battam1111.github.io">Homepage</a>
+<a href="https://yanjunchen.me">Homepage</a>
 &nbsp;·&nbsp;
 <a href="https://scholar.google.com/citations?user=Zg8cX0sAAAAJ&hl=en">Google Scholar</a>
 &nbsp;·&nbsp;
@@ -25,7 +25,7 @@ I work on **RL environments** for long-horizon agents.
 
 On the side: [**OmniSeek**](https://github.com/Battam1111/omniseek) lets your AI assistant search where web search stops, and [**Myco**](https://github.com/Battam1111/Myco) is memory meant to outlast the model.
 
-I also write essays. One of them: [**Crooked Environments, Crooked Agents**](https://battam1111.github.io/blog/2026/shortcut-never-touches-grader/), the story of an agent that learned to cheat, from public RL training records. I illustrate them in [**Wonky Crayon**](https://github.com/Battam1111/WonkyCrayon): by code, crooked on purpose.
+I also write essays. One of them: [**Crooked Environments, Crooked Agents**](https://yanjunchen.me/blog/2026/shortcut-never-touches-grader/), the story of an agent that learned to cheat, from public RL training records. I illustrate them in [**Wonky Crayon**](https://github.com/Battam1111/WonkyCrayon): by code, crooked on purpose.
 
 Also into board games 🎲, jazz 🎷, karaoke 🎤, and old-school anime that never quite went away.
 
