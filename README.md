@@ -23,7 +23,7 @@ I work on **RL environments** for long-horizon agents.
 
 [**VmaxRL**](https://github.com/Battam1111/VmaxRL) is an RL engine in JAX that trains eight seeds together on one GPU, at 9.34x the throughput of eight Brax processes (A100, HumanoidWalk). No seed changes another's numbers.
 
-On the side: [**OmniSeek**](https://github.com/Battam1111/omniseek) lets your AI assistant search where web search stops, and [**Myco**](https://github.com/Battam1111/Myco) is memory meant to outlast the model.
+On the side: I work with a team of agents every day, and the part they search with is public: [**OmniSeek**](https://github.com/Battam1111/omniseek) lets your AI assistant search where web search stops. [**Myco**](https://github.com/Battam1111/Myco) is memory meant to outlast the model.
 
 I also write essays. One of them: [**Crooked Environments, Crooked Agents**](https://yanjunchen.me/blog/2026/shortcut-never-touches-grader/), the story of an agent that learned to cheat, from public RL training records. I illustrate them in [**Wonky Crayon**](https://github.com/Battam1111/WonkyCrayon): by code, crooked on purpose.
 
